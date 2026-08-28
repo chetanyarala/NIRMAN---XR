@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local and generated datasets are too large for a normal GitHub repository.
+data/*
+!data/.gitkeep
+
+# Trained model binaries are stored outside GitHub's regular file limits.
+models/*.pt
+models/*.pth
+models/*.onnx
