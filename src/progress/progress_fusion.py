@@ -47,9 +47,7 @@ from typing import Any, Dict, List, Tuple
 # CONFIGURATION
 # ============================================================
 
-PROJECT_ROOT = Path(
-    "/Users/reddyamar/NIRMAN-XR"
-)
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 BIM_INPUT = (
     PROJECT_ROOT

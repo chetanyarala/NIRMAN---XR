@@ -52,7 +52,7 @@ from torchvision.models import ResNet50_Weights, resnet50
 # PATHS
 # ================================================================
 
-PROJECT_ROOT = Path("/Users/reddyamar/NIRMAN-XR")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 IMAGE_ROOT = (
     PROJECT_ROOT
