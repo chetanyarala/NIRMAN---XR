@@ -1328,7 +1328,7 @@ if __name__ == "__main__":
 
         print(
             "Existing saved observations were preserved."
-        )from __future__ import annotations
+        )
 
 import json
 import subprocess

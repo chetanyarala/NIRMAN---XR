@@ -32,8 +32,7 @@ Run from project root:
 
 or:
 
-    /Users/reddyamar/NIRMAN-XR/.venv/bin/python \
-        /Users/reddyamar/NIRMAN-XR/src/ml/train_trimodal.py
+    python src/ml/train_trimodal.py
 
 ======================================================================
 IMPORTANT FIXES

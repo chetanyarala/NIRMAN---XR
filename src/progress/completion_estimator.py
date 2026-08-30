@@ -39,6 +39,7 @@ import math
 import os
 import re
 from collections import Counter, defaultdict
+from pathlib import Path
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -47,7 +48,7 @@ from typing import Any, Dict, List, Optional, Tuple
 # PATHS
 # ================================================================
 
-PROJECT_ROOT = "/Users/reddyamar/NIRMAN-XR"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 SITE_EVIDENCE_PATH = os.path.join(
     PROJECT_ROOT,

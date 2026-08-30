@@ -36,7 +36,7 @@ import ifcopenshell
 import ifcopenshell.geom
 
 
-PROJECT_ROOT = Path("/Users/reddyamar/NIRMAN-XR")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 INPUT_PATH = (
     PROJECT_ROOT

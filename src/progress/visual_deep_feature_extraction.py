@@ -56,9 +56,7 @@ from torchvision import models
 # PATHS
 # ======================================================================
 
-PROJECT_ROOT = Path(
-    "/Users/reddyamar/NIRMAN-XR"
-)
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 PROGRESS = (
     PROJECT_ROOT

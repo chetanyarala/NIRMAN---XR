@@ -36,7 +36,7 @@ VERSION = "NIRMAN-OBS-4.0"
 # PATHS
 # ============================================================================
 
-ROOT = Path("/Users/reddyamar/NIRMAN-XR")
+ROOT = Path(__file__).resolve().parents[2]
 
 MULTIMODAL_FEATURE_PATH = (
     ROOT

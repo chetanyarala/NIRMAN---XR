@@ -6,6 +6,15 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 
+def safe_float(val: Any, default: float = 0.0) -> float:
+    if val is None:
+        return default
+    try:
+        return float(val)
+    except (ValueError, TypeError):
+        return default
+
+
 # =============================================================================
 # NIRMAN RECOVERY & DECISION INTELLIGENCE ENGINE
 # =============================================================================
@@ -84,21 +93,21 @@ def calculate_priority(
     task: Dict[str, Any]
 ) -> Dict[str, Any]:
 
-    deviation = float(
+    deviation = safe_float(
         task.get(
             "schedule_deviation",
             0.0
         )
     )
 
-    confidence = float(
+    confidence = safe_float(
         task.get(
             "confidence",
             0.0
         )
     )
 
-    evidence = float(
+    evidence = safe_float(
         task.get(
             "evidence_coverage",
             0.0
@@ -255,21 +264,21 @@ def estimate_recovery(
     task: Dict[str, Any]
 ) -> Dict[str, Any]:
 
-    deviation = float(
+    deviation = safe_float(
         task.get(
             "schedule_deviation",
             0.0
         )
     )
 
-    actual = float(
+    actual = safe_float(
         task.get(
             "actual_progress",
             0.0
         )
     )
 
-    expected = float(
+    expected = safe_float(
         task.get(
             "expected_progress",
             0.0
@@ -627,21 +636,27 @@ def run() -> None:
                 task.get("status"),
 
             "expected_progress":
-                task.get(
-                    "expected_progress",
-                    0.0
+                safe_float(
+                    task.get(
+                        "expected_progress",
+                        0.0
+                    )
                 ),
 
             "actual_progress":
-                task.get(
-                    "actual_progress",
-                    0.0
+                safe_float(
+                    task.get(
+                        "actual_progress",
+                        0.0
+                    )
                 ),
 
             "schedule_deviation":
-                task.get(
-                    "schedule_deviation",
-                    0.0
+                safe_float(
+                    task.get(
+                        "schedule_deviation",
+                        0.0
+                    )
                 ),
 
             "priority":
